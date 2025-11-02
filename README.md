@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides Pokémon stats and images using the PokeAPI.
 
+<a href="https://glama.ai/mcp/servers/@t-daiki96/poke_mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@t-daiki96/poke_mcp/badge" alt="Pokémon Server MCP server" />
+</a>
+
 ## Features
 
 - **get_pokemon_stats**: Get Pokémon base stats (HP, Attack, Defense, Special Attack, Special Defense, Speed)
